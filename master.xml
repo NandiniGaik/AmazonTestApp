@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+
+  <listeners>
+  	<listener class-name="testUtilities.ExtentReportManager"/>
+  </listeners>
+  
+  <test thread-count="5" name="Test">
+  	<parameter name="browser" value="chrome"></parameter>
+  	<parameter name="os" value="Windows"/>
+    <classes>
+     
+         <!--    <class name="testCases.HomePageSuite"/>-->
+         <!--  <class name="testCases.RegisterSuite"/>-->
+         
+         <class name="testCases.Login"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> 
